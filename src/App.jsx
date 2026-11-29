@@ -144,6 +144,7 @@ const githubUrl = 'https://github.com/oumike'
 const linkedInUrl = 'https://www.linkedin.com/in/michael-cojocari-83b1495/'
 const blueskyUrl = 'https://bsky.app/profile/oumike.bsky.social'
 const mastodonUrl = 'https://mastodon.social/@oumike'
+const qrzUrl = 'https://www.qrz.com/db/KF8CQP'
 const gmailUrl = 'mailto:michael.cojocari@gmail.com'
 const coffeeUrl = 'https://buymeacoffee.com/oumike'
 
@@ -379,6 +380,14 @@ function App() {
               rel="me noreferrer"
             >
               Mastodon
+            </a>
+            <a
+              className="footer-link"
+              href={qrzUrl}
+              target="_blank"
+              rel="noreferrer"
+            >
+              QRZ
             </a>
             <a
               className="footer-link"

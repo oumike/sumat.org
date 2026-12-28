@@ -2,10 +2,12 @@
 
 Simple React website that links to:
 
-- https://www.indiebooksofdetroit.com
 - https://camillia.sumat.org
 - https://platy.sumat.org
 - https://monster.sumat.org
+- https://oumike.github.io/scheff-zello/
+- https://oumike.github.io/scheff-echolink/
+- https://www.indiebooksofdetroit.com
 
 ## Local development
 

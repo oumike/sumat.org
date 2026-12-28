@@ -48,13 +48,6 @@ function modeForNow() {
 
 const projects = [
   {
-    name: 'Indie Books of Detroit',
-    url: 'https://www.indiebooksofdetroit.com',
-    label: 'www.indiebooksofdetroit.com',
-    summary:
-      'A photo blog documenting independent bookstores in and around Detroit, with writeups and imagery from visits around Michigan.',
-  },
-  {
     name: 'Camillia',
     url: 'https://camillia.sumat.org',
     label: 'camillia.sumat.org',
@@ -75,16 +68,37 @@ const projects = [
     summary:
       'Standalone ESP32 firmware client for the cyberspace.online text-only social network: cIRC chat, C-Mail, the Feed, guilds and profiles, with a browser flasher.',
   },
+  {
+    name: 'Scheff for Zello',
+    url: 'https://oumike.github.io/scheff-zello/',
+    label: 'oumike.github.io/scheff-zello',
+    summary:
+      'A Zello push-to-talk client for ESP32-S3 and ESP32-P4 handhelds, carrying Opus voice and channel text through the board\'s own mic and speaker, configurable from the touch screen or a browser.',
+  },
+  {
+    name: 'Scheff for EchoLink',
+    url: 'https://oumike.github.io/scheff-echolink/',
+    label: 'oumike.github.io/scheff-echolink',
+    summary:
+      'An EchoLink client for ESP32 handhelds and the CardputerZero that uses each board\'s display, mic, speaker and Wi-Fi to connect to stations, repeaters and conferences without a PC.',
+  },
+  {
+    name: 'Indie Books of Detroit',
+    url: 'https://www.indiebooksofdetroit.com',
+    label: 'www.indiebooksofdetroit.com',
+    summary:
+      'A photo blog documenting independent bookstores in and around Detroit, with writeups and imagery from visits around Michigan.',
+  },
 ]
 
 const meshRelated = [
     {name: 'WWMeshGroup', url: 'https://wwmeshgroup.ddns.net/index.html', label: 'wwmeshgroup.org', summary: 'A fantastic group of people!'},
   {
-    name: 'Potato',
-    url: 'https://potato.sumat.org',
-    label: 'potato.sumat.org',
+    name: 'Eastside Mesh',
+    url: 'https://eastsidemesh.com',
+    label: 'eastsidemesh.com',
     summary:
-      'A live Potato Mesh dashboard for WWMeshGroup showing real-time mesh chat activity, recent traffic, and currently heard nodes.',
+      'A community-owned LoRa mesh network that started on Detroit\'s east side and is expanding across east Michigan, running Meshtastic and MeshCore.',
   },
   {
     name: 'MichMesh',
@@ -118,11 +132,11 @@ const awesomeProjects = [
           'MeshCore Meshcomod firmware with a full touchscreen experience for supported devices, including on-device maps, chat, channels, and contacts.',
     },
     {
-        name: 'SigurdOS',
-        url: 'https://www.sigurdos.dev',
-        label: 'www.sigurdos.dev',
+        name: 'Squatch Mesh',
+        url: 'https://squatchmesh.com',
+        label: 'squatchmesh.com',
         summary:
-          'A fully open-source T-Deck firmware with multi-channel mesh chat, offline tile maps, diagnostics, and regular community-driven releases.',
+          'Free, open-source MeshCore firmware that turns the LilyGo T-Deck, T-Lora Pager and ThinkNode M9 into standalone off-grid messengers, with channels, DMs, rooms and Wi-Fi self-updates.',
     },
     {
         name: 'Ratspeak',
